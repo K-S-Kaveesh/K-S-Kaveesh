@@ -1,21 +1,17 @@
-<!-- 1. FIRST BOX: NAME BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=210&section=header&text=Kaveesh%20K%20S&fontSize=42&fontColor=ffffff&animation=twinkling&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Software%20Developer&descFontSize=18&descAlignY=68" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24,30&height=210&section=header&text=Kaveesh%20K%20S&fontSize=42&fontColor=ffffff&animation=twinkling&desc=AI%20%26amp%3B%20Data%20Science%20Student%20%7C%20Software%20Developer&descFontSize=18&descAlignY=68" width="100%"/>
 </p>
 
-<!-- DYNAMIC TYPING TEXT -->
 <p align="center">
   <a href="https://k-s-kaveesh.github.io/kaveesh-portfolio/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Kaveesh+K+S+%F0%9F%91%8B;Building+AI+%26+Full-Stack+Applications;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- 2. SECOND BOX: STABLE RETRO RUNNER DIVIDER -->
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Retro Runner Bar" />
 </p>
 
-<!-- 3. TOP LINKS: LINKEDIN, PORTFOLIO, RESUME -->
 <p align="center">
   <a href="https://www.linkedin.com/in/kaveesh-k-s-809bb1324/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -110,12 +106,10 @@ I am a final-year **B.Tech in Artificial Intelligence & Data Science** student a
 
 <br/>
 
-<!-- PROFILE VIEWS COUNTER -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=K-S-Kaveesh&color=007acc&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
-<!-- 4. CLOSING RETRO PACMAN BAR -->
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4722-b06c-46707e9714ac.gif" width="100%" alt="Pacman Animation" />
 </p>
