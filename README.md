@@ -1,8 +1,7 @@
 <!-- HERO BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=220&section=header&text=Kaveesh%20K%20S&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Full-Stack%20%26%20Mobile%20Developer&descSize=17&descAlignY=62" width="100%" alt="Kaveesh K S Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Kaveesh%20K%20S&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Software%20Developer&descSize=17&descAlignY=62" width="100%" alt="Kaveesh K S Banner" />
 </p>
-
 <!-- DYNAMIC TYPING INTRO -->
 <p align="center">
   <a href="https://k-s-kaveesh.github.io/kaveesh-portfolio/">
